@@ -1,0 +1,19 @@
+[package]
+name = "egor_editor"
+version = "0.7.0"
+edition = "2024"
+authors = ["wick3dr0se <wick3dr0se@protonmail.com>"]
+description = "Scene editor & level design tool for egor, built with egor"
+license = "MIT"
+repository = "https://github.com/wick3dr0se/egor"
+keywords = ["egor", "editor"]
+
+[workspace]
+resolver = "2"
+members = ["egor_scene"]
+
+[dependencies]
+egor = { git = "https://github.com/wick3dr0se/egor", rev = "1da6a4c", features = [
+    "ui",
+] }
+egor_scene = { path = "./egor_scene" }
